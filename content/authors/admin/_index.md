@@ -220,6 +220,6 @@ awards:
 
 <div style="text-align: justify;">
 
-As a Data Engineer, I specialise in designing and optimising scalable data architectures, ETL workflows, and data processing solutions. With extensive experience in Python, SQL, and database modelling, I develop reliable data systems, automate complex processes, and work with large-scale datasets. My expertise spans cloud computing, distributed processing, software development, and advanced analytics. I focus on building efficient, maintainable architectures, ensuring data quality, and combining software engineering principles with data management to deliver robust solutions across different domains.
+As a software and data engineer, I specialise in Python development and scalable data solutions. I have experience designing data processing workflows, automating complex tasks, developing database solutions, and working with large-scale datasets. My expertise spans Python, SQL, ETL processes, database modelling, cloud computing, distributed processing, and advanced analytics. I focus on building reliable, efficient, and maintainable solutions, combining software engineering principles with data management to address complex technical challenges across different domains.
 
 </div> 
