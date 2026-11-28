@@ -199,7 +199,7 @@ languages:
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
   - title: University Lectureship 🎓
-    url: https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-predoctorales-formacion-doctoresas-2020
+    url: https://www.ciencia.gob.es/
     date: '2021-12-01'
     awarder: Ministerio de Ciencia, Innovación y Universidades
     summary: |
